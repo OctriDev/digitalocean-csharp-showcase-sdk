@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevDigitalocean/OctridevDigitalocean.csproj" />
+    <Project Path="src/OctridevDigitalocean.Cli/OctridevDigitalocean.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevDigitalocean.Tests/OctridevDigitalocean.Tests.csproj" />
+  </Folder>
+</Solution>
